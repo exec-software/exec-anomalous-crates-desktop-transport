@@ -19,5 +19,5 @@ service_adapter = [
 ]
 
 [dependencies]
-anomalous-desktop-scene = { path = "../anomalous-desktop-scene", optional = true }
-anomalous-desktop-service = { path = "../anomalous-desktop-service", optional = true }
+anomalous-desktop-scene = { path = "../desktop-scene", optional = true }
+anomalous-desktop-service = { path = "../desktop-service", optional = true }
